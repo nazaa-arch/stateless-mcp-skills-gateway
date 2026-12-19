@@ -1,5 +1,7 @@
 # stateless-mcp-skills-gateway
 
+[![CI](https://github.com/nazaa-arch/stateless-mcp-skills-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/stateless-mcp-skills-gateway/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Gateway **Stateless MCP & Agent Skills** (**Python + TypeScript / Next.js**) yang mengimplementasikan pola **Progressive Disclosure** (Agentic AI Foundation / AAIF) untuk mengatasi *tool bloat* pada prompt LLM dengan memuat instruksi `SKILL.md` dan skema JSON MCP secara dinamis sesuai konteks.
 
 ## Fitur Utama
